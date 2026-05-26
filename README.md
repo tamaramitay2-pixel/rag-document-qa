@@ -1,4 +1,4 @@
-# PDF RAG Query Engine 📄🔍
+# PDF RAG Query Engine 
 
 A Retrieval-Augmented Generation (RAG) pipeline built with `llama_index` and OpenAI. This project ingests local PDF documents, processes them into vector embeddings, and allows users to query the document content using natural language. 
 
